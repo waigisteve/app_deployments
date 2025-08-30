@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Meal Planner Web App
 
 A modern meal-planning dashboard built with React and Node.js. Includes Google OAuth login, social sharing, and a customizable menu UI.
@@ -115,3 +116,7 @@ You can select multiple items for each meal, view images, and share your custom 
 ## License
 
 MIT
+=======
+# app_deployments
+app design and deploy
+>>>>>>> 96af0f95c002f41d35d70185ae7ae81d697a4c4c
